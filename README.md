@@ -31,7 +31,7 @@ KiCad schematic for wiring up an HD404720 to an external ROM, based on RE result
 
 A set of three pins on the chip enable TEST-mode when put into a specific configuration. TEST, R92 and R93. TEST must be pulled low, R92 high and R93 low. These pins are also used to put the device into ROM-programming mode on OTP and re-programmable parts, but using a different combination.
 
-The existance of this programming mode, and the specific voltage level combination on not one, but three pins to enter it were the first hint that a TEST-mode might exist. During ROM-programming mode, the device has to present address inputs and a bi-directional data bus to allow access to the ROM. However, the address lines are only every inputs and the bus must be controlled externally, but there was enough evidence to investigate.
+The existance of this programming mode, and the specific voltage level combination on not one, but three pins to enter it were the first hint that a TEST-mode might exist. During ROM-programming mode, the device has to present address inputs and a bi-directional data bus to allow access to the ROM. However, the address lines are only ever inputs and the bus must be controlled externally, but there was enough evidence to investigate.
 
 The datasheet warns against releasing RESET while TEST is low.
 
