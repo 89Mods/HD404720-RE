@@ -49,4 +49,4 @@ The signal on D4 is shapped oddly, but its rising edge will always overlap with 
 
 The MCU appears to run in machine cycles that are a constant 4 clock cycles long, with D4 and D6 synchronized to them. As a result, counting clock cycles to know when to latch the address and when to provide an instruction is also possible.
 
-No other pins of the MCU are used in the TEST-mode and can be used for GPIO. This leaves about half of the D-lines, 26 GPIOs pins, which includes all with alternative special-purposes, such as the serial ports or PWM out. However, the TEST-mode pins overlap almost entirely with the VFD driver functionality, but this is useless anyways as it depends on a second internal ROM, which cannot be accessed externally.
+No other pins of the MCU are used in the TEST-mode and can be used for GPIO. This leaves about half of the D-lines and 26 GPIOs pins, which includes all with alternative special-purposes, such as the serial ports or PWM out. However, the TEST-mode pins overlap almost entirely with the VFD driver functionality, but this is useless anyways as it depends on a second internal ROM, which cannot be overriden externally.
