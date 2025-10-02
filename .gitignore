@@ -1,0 +1,7 @@
+*.bin
+*.lst
+*.class
+*.hex
+*.o
+*/*-backups/
+*/fabrication-toolkit-options.json
